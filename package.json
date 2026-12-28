@@ -33,7 +33,7 @@
     "dotenv": "^18.0.10",
     "envalid": "^9.0.0",
     "express": "^5.2.1",
-    "influx": "^5.12.0",
+    "influx": "^5.13.1",
     "mqtt": "^5.16.1",
     "mysql2": "^3.24.6",
     "shared-data": "git@github.com:velopera/shared-data.git",
